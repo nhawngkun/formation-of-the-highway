@@ -1,5 +1,30 @@
 {
   "dependencies": {
+    "com.nabagame.core": {
+      "version": "https://gitlab.com/nbg-team1/nbg-core/core-main.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.textmeshpro": "3.0.6"
+      },
+      "hash": "dc7c36173693a30eaaf2a8121f5faf533d956e8a"
+    },
+    "com.nabagame.googlesheet.importer": {
+      "version": "https://gitlab.com/nbg-team1/nbg-core/googlesheet-importer-main.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "4965e585d71331305c5339b0eac8d6554425ebd5"
+    },
+    "com.nabagame.ui": {
+      "version": "https://gitlab.com/nbg-team1/nbg-core/ui-main.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.textmeshpro": "3.0.6"
+      },
+      "hash": "e63f1989442bab46ace44399d472d2b6b3c23110"
+    },
     "com.unity.2d.animation": {
       "version": "9.2.0",
       "depth": 1,

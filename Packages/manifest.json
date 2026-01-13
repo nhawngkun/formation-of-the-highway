@@ -1,5 +1,8 @@
 {
   "dependencies": {
+    "com.nabagame.core": "https://gitlab.com/nbg-team1/nbg-core/core-main.git",
+    "com.nabagame.googlesheet.importer": "https://gitlab.com/nbg-team1/nbg-core/googlesheet-importer-main.git",
+    "com.nabagame.ui": "https://gitlab.com/nbg-team1/nbg-core/ui-main.git",
     "com.unity.collab-proxy": "2.11.2",
     "com.unity.feature.2d": "2.0.1",
     "com.unity.ide.rider": "3.0.36",
